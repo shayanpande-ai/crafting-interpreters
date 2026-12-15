@@ -1,0 +1,20 @@
+# Java build files
+*.class
+out/
+bin/
+build/
+
+# C build files
+*.o
+*.exe
+*.obj
+*.dll
+*.out
+
+# IDE files
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
