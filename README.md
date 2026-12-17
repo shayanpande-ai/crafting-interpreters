@@ -28,13 +28,4 @@ following Robert Nystrom's Crafting Interpreters.
 - [ ] Garbage collector.
 
 ## Reference
-
 https://craftinginterpreters.com/
-
-
-git add .
-git commit -m "chore: initialize interpreter project"
-
-git remote add origin https://github.com/shayanpande-ai/crafting-interpreters.git
-
-git push -u origin main
